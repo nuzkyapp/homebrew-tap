@@ -1,6 +1,6 @@
 cask "nuzky" do
-  version "0.1.20-alpha"
-  sha256 "2d1323b4d9986044993985949296d5f1bc34365c7e5c722350907f55a01d920a"
+  version "0.1.21-alpha"
+  sha256 "3304e742c7c7e30de5e682d4e283a69c2b53223976944c9a5713b51ce49e54dd"
 
   url "https://github.com/nuzkyapp/nuzky/releases/download/v#{version}/Nuzky_#{version}_aarch64.dmg",
       verified: "github.com/nuzkyapp/nuzky/"
