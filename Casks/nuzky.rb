@@ -1,6 +1,6 @@
 cask "nuzky" do
-  version "0.1.21-alpha"
-  sha256 "3304e742c7c7e30de5e682d4e283a69c2b53223976944c9a5713b51ce49e54dd"
+  version "0.1.22-alpha"
+  sha256 "12541bbdb09e9dc206ce0f7f39e1cf1a02b20e86cef6ad355c0691ed422d8b1a"
 
   url "https://github.com/nuzkyapp/nuzky/releases/download/v#{version}/Nuzky_#{version}_aarch64.dmg",
       verified: "github.com/nuzkyapp/nuzky/"
@@ -19,6 +19,7 @@ cask "nuzky" do
   depends_on macos: :sequoia
 
   app "Nuzky.app"
+  binary "#{appdir}/Nuzky.app/Contents/Resources/bin/nuzky"
 
   zap trash: [
     "~/Library/Caches/app.nuzky",
